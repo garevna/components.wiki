@@ -1,0 +1,151 @@
+# Irina Fylyppova
+
+**Vue.js** | **Nuxt.js** | **JavaScript** Developer
+
+Email: irina.h.fylyppova@gmail.com
+
+[LinkedIn](https://www.linkedin.com/in/garevna/)
+
+[GitHub](https://github.com/garevna)
+
+Location: **Kharkiv**
+
+____________________________
+
+## Professional Summary
+
+<img height="80" src="https://garevna.github.io/js-samples/images/JS.gif" />
+<img height="90" src="https://garevna.github.io/js-samples/images/vue-logo.png" />
+<img height="80" src="https://garevna.github.io/js-samples/images/nuxt-logo.png" />
+<br>
+<img height="32" src="https://garevna.github.io/js-lessons/icons/firebase.png" />
+<img height="32" src="https://garevna.github.io/js-lessons/icons/postman.png" />
+<img height="32" src="https://garevna.github.io/js-lessons/icons/swagger.png" />
+<img height="48" src="https://garevna.github.io/js-lessons/icons/github.png" />
+<img height="48" src="https://garevna.github.io/js-lessons/icons/bash.png" />
+<img height="36" src="https://garevna.github.io/js-lessons/icons/npm.png" />
+<br>
+<img height="48" src="https://garevna.github.io/js-lessons/icons/google-maps.png" />
+<img height="48" src="https://garevna.github.io/js-samples/images/google-charts.png" />
+
+<br><br>
+
+Experienced Vue.js and Nuxt.js developer with over 8 years of commercial experience.
+
+Proven track record in leading teams and delivering high-quality software solutions for Australian companies, including DGtek and Pineapple.net.
+
+Strong background in JavaScript development with a focus on client-side technologies.
+
+Adept at problem-solving, team management, and driving projects to successful completion.
+
+## ![](https://garevna.github.io/js-lessons/icons/briefcase.png) Technical Skills
+
+**Frontend**: Vue.js, Nuxt.js, JavaScript (ES6+), HTML5, CSS3, Vuetify
+
+**Backend**: Node.js, Express.js
+
+**Tools & Platforms**: Git, Webpack, Babel
+
+**APIs**: REST, Google Maps, Geoscape, Google Charts, IndexedDB, Web-workers and other
+___________________________________________
+
+## Professional Experience
+
+### <img width="80" src="https://garevna.github.io/admin-dashboard/img/logo.png" />   DGtek
+
+Senior Vue.js Developer & Team Lead
+
+2019 – 2023 | Melbourne, Australia (Remote)
+
+Led a team of 5 developers to deliver scalable web applications using Vue.js and Nuxt.js.
+
+Designed and implemented new features, improving user engagement by 25%.
+
+Collaborated with cross-functional teams to ensure smooth project delivery.
+
+Conducted code reviews, mentoring junior developers, and promoting best coding practices.
+
+Optimized application performance, reducing load times by 30%.
+
+____________________________________________
+
+### <img width="60" src="https://garevna.github.io/pineapple.net/img/icons/android-chrome-192x192.png" /> Pineapple.net
+Senior JavaScript Developer
+
+2019 – 2023 | Melbourne, Australia (Remote)
+
+Developed and maintained web applications using Vue.js, ensuring compatibility across multiple devices and platforms.
+
+Implemented a custom component library, reducing development time for new features by 40%.
+
+Worked closely with designers to create intuitive and responsive UI/UX.
+
+Integrated third-party APIs, enhancing application functionality and user experience.
+
+Participated in daily stand-ups, sprint planning, and retrospectives as part of the Agile team.
+
+_______________________________________________
+
+## ![](https://garevna.github.io/js-lessons/icons/study.png) Education
+Master in Mathematics
+
+V. N. Karazin Kharkiv National University
+
+PhD, docent
+____________________________________
+
+## Projects
+### <img width="64" src="https://garevna.github.io/admin-dashboard/img/logo.png" /> Portal
+
+Team lead
+
+The main parts of the portal are:
+
+1. Reseller's portal
+2. Multifunctional admin portal
+
+The admin area provides various login options with different access rights.
+
+The supervisor can change access rights settings, add new categories of rights, etc.
+
+Processing of client' connection requests from resellers, queue management, scheduling, setting up free lots depending on the number of connection teams.
+
+Calculating the cost of connecting a client.
+
+Creation of financial reports for shareholders.
+
+Import/export DB of clients from/to Excel.
+
+Using Telegram chat bot for emergency customer requests.
+
+Reactive reflection of changes made by resellers in the admin portal, as well as in reseller portals of changes made by admins.
+
+...A lot of other features.
+
+Setting up a service-worker to promptly display changes after the next build.
+
+
+REST API, IndexedDB, web-workers.
+
+Google Maps, Geoscape, Google Charts for reports.
+
+
+### <img width="48" src="https://garevna.github.io/pineapple.net/img/icons/android-chrome-192x192.png" /> CMS
+
+Senior Vue.js | Nuxt.js developer
+
+Maintenance (content editing, customisation of the forms and complex form fields with validation, feedback customisation) of active pages (subdomains).
+
+Creation and maintenance of new pages with a common start page (deploy without the need to set up subdomains). 
+
+Frontend: Vue.js, Vuetify, Nuxt
+Backend: Node.js, Express.
+
+## Languages
+English B1-B2
+
+## References
+[![](https://garevna.github.io/js-samples/images/JS.gif)](https://garevna.github.io/js-lessons)
+
+## Reviews and recommendations
+[<img width="48" src="https://garevna.github.io/admin-dashboard/img/logo.png" /> DGtek](https://www.linkedin.com/in/garevna/details/recommendations/?detailScreenTabIndex=2)
