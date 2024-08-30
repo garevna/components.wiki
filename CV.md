@@ -145,7 +145,9 @@ Backend: Node.js, Express.
 English B1-B2
 
 ## References
-[![](https://garevna.github.io/js-samples/images/JS.gif)](https://garevna.github.io/js-lessons)
+<a href="https://garevna.github.io/js-lessons/" target="blank">
+  <img src="https://garevna.github.io/js-samples/images/JS.gif" height="64" />
+</a>
 
 ## Reviews and recommendations
 [<img width="48" src="https://garevna.github.io/admin-dashboard/img/logo.png" /> DGtek](https://www.linkedin.com/in/garevna/details/recommendations/?detailScreenTabIndex=2)
