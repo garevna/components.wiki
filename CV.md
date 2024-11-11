@@ -46,7 +46,7 @@ Adept at problem-solving, team management, and driving projects to successful co
 
 **Tools & Platforms**: Git, Webpack, Babel
 
-**APIs**: REST, Google Maps, Geoscape, Google Charts, IndexedDB, Web-workers and other
+**APIs**: REST, Google Maps, Geoscape, Google Charts, IndexedDB, Web-workers, Service worker and other
 ___________________________________________
 
 ## Professional Experience
