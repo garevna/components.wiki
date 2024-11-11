@@ -25,7 +25,7 @@ ____________________________
 <img height="48" src="https://garevna.github.io/js-samples/images/bash.png" />
 <img height="16" src="https://garevna.github.io/js-samples/images/npm.png" />
 <br>
-<img height="48" src="https://garevna.github.io/js-samples/images/google-maps.jpg" />
+<img height="64" src="https://garevna.github.io/js-samples/images/google-maps.jpg" />
 <img height="48" src="https://garevna.github.io/js-samples/images/google-charts.png" />
 
 <br><br>
