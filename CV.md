@@ -18,14 +18,14 @@ ____________________________
 <img height="90" src="https://garevna.github.io/js-samples/images/vue-logo.png" />
 <img height="80" src="https://garevna.github.io/js-samples/images/nuxt-logo.png" />
 <br>
-<img height="32" src="https://garevna.github.io/js-lessons/icons/firebase.png" />
-<img height="32" src="https://garevna.github.io/js-lessons/icons/postman.png" />
-<img height="32" src="https://garevna.github.io/js-lessons/icons/swagger.png" />
-<img height="48" src="https://garevna.github.io/js-lessons/icons/github.png" />
-<img height="48" src="https://garevna.github.io/js-lessons/icons/bash.png" />
-<img height="36" src="https://garevna.github.io/js-lessons/icons/npm.png" />
+<img height="28" src="https://garevna.github.io/js-samples/images/firebase.png" />
+<img height="44" src="https://garevna.github.io/js-samples/images/postman.png" />
+<img height="32" src="https://garevna.github.io/js-samples/images/swagger.jpeg" />
+<img height="48" src="https://garevna.github.io/js-samples/images/github.png" />
+<img height="48" src="https://garevna.github.io/js-samples/images/bash.png" />
+<img height="16" src="https://garevna.github.io/js-samples/images/npm.png" />
 <br>
-<img height="48" src="https://garevna.github.io/js-lessons/icons/google-maps.png" />
+<img height="48" src="https://garevna.github.io/js-samples/images/google-maps.png" />
 <img height="48" src="https://garevna.github.io/js-samples/images/google-charts.png" />
 
 <br><br>
