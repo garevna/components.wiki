@@ -151,3 +151,5 @@ English B1-B2
 
 ## Reviews and recommendations
 [<img width="48" src="https://garevna.github.io/admin-dashboard/img/logo.png" /> DGtek](https://www.linkedin.com/in/garevna/details/recommendations/?detailScreenTabIndex=2)
+
+![572f240c731ddadeaecd0ed1cdc8ab67](https://github.com/user-attachments/assets/9a29f3f9-4afa-43e1-9a09-0e0b2def69eb)
