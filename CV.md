@@ -4,9 +4,7 @@
 
 Email: irina.h.fylyppova@gmail.com
 
-[LinkedIn](https://www.linkedin.com/in/garevna/)
-
-[GitHub](https://github.com/garevna)
+[<img height="48" src="https://garevna.github.io/js-samples/images/github.png" />](https://github.com/garevna)
 
 Location: **Kharkiv**
 
@@ -22,7 +20,8 @@ ____________________________
 <img height="28" src="https://garevna.github.io/js-samples/images/firebase.png" />
 <img height="44" src="https://garevna.github.io/js-samples/images/postman.png" />
 <img height="32" src="https://garevna.github.io/js-samples/images/swagger.jpeg" />
-<img height="48" src="https://garevna.github.io/js-samples/images/github.png" />
+
+<img height="44" src="https://github.com/user-attachments/assets/d6a180f0-e6b6-4ce8-b7c3-45e494bb2761" />
 <img height="48" src="https://garevna.github.io/js-samples/images/bash.png" />
 <img height="16" src="https://garevna.github.io/js-samples/images/npm.png" />
 <br>
