@@ -4,9 +4,12 @@
 
 Email: irina.h.fylyppova@gmail.com
 
-[<img height="48" src="https://garevna.github.io/js-samples/images/github.png" />](https://github.com/garevna)<br>
+[<img height="48" src="https://garevna.github.io/js-samples/images/github.png" />](https://github.com/garevna)
+<br>
+<br>
 [<img height="16" src="https://garevna.github.io/js-samples/images/npm.png" />](https://www.npmjs.com/settings/garevna/packages)
-
+<br>
+<br>
 Location: **Kharkiv**
 
 ____________________________
