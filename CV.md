@@ -42,9 +42,10 @@ Strong background in JavaScript development with a focus on client-side technolo
 
 Adept at problem-solving, team management, and driving projects to successful completion.
 
+
 ## ![](https://garevna.github.io/js-lessons/icons/briefcase.png) Technical Skills
 
-**Frontend**: Vue.js, Nuxt.js, JavaScript (ES6+), HTML5, CSS3, Vuetify
+**Frontend**: Vue.js, Vue3 (Composition API), Nuxt.js, JavaScript (ES6+), Typescript, HTML5, CSS3, Vuetify
 
 **Backend**: Node.js, Express.js
 
