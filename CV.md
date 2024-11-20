@@ -18,6 +18,7 @@ ____________________________
 <img height="90" src="https://garevna.github.io/js-samples/images/vue-logo.png" />
 <img height="80" src="https://garevna.github.io/js-samples/images/nuxt-logo.png" />
 <br>
+<img height="48" src="https://keenethics.com/wp-content/uploads/2022/01/rest-api-1.svg" />
 <img height="28" src="https://garevna.github.io/js-samples/images/firebase.png" />
 <img height="44" src="https://garevna.github.io/js-samples/images/postman.png" />
 <img height="32" src="https://garevna.github.io/js-samples/images/swagger.jpeg" />
