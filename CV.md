@@ -124,6 +124,8 @@ Reactive reflection of changes made by resellers in the admin portal, as well as
 
 Setting up a service-worker to promptly display changes after the next build.
 
+[<img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" width="48" /> **Demo**](https://www.youtube.com/playlist?list=PLaum0i8Jzw-uzioRfS95KUfMyH4Y3unkT)
+
 
 REST API, IndexedDB, web-workers.
 
