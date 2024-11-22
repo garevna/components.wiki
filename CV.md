@@ -160,3 +160,21 @@ English B1-B2
 [<img width="48" src="https://garevna.github.io/admin-dashboard/img/logo.png" /> DGtek](https://www.linkedin.com/in/garevna/details/recommendations/?detailScreenTabIndex=2)
 
 ![572f240c731ddadeaecd0ed1cdc8ab67](https://github.com/user-attachments/assets/9a29f3f9-4afa-43e1-9a09-0e0b2def69eb)
+
+________________________________________________________
+
+## <img width="120" src="https://www.openaccessgovernment.org/wp-content/uploads/2018/11/dreamstime_s_86625573-696x445.jpg" /> Power cuts
+
+In case of temporary power cuts, if there are any, I have a battery that can hold my comp, I have a notebook whose battery lasts 4 hours (usually there are no power cuts longer then 4h) and a phone with a powerbank that I use to give myself 4G when the router isn't working. I'm pretty much always connected. 
+
+What's more, during the blackout period, every supermarket in our area becomes a ‘charge point’ where you can charge all your devices. All our cafes provide an opportunity to come with notebook and work, there are generators and internet. Kharkiv has long ago adapted to the situation, life goes on.
+
+_______________________________
+
+На випадок тимчасових відключень, якщо такі будуть, у мене є акумулятор, який може тримати комп, є ноутбук, акумулятор якого тримає 4 години (зазвичай довших відключень не буває), і телефон з пауербанком, з якого я роздаю собі 4G, коли не працює роутер. На зв'язку я практично завжди. 
+
+Ба більше, у нас у період відключень кожен супермаркет стає «пунктом незламності», де можна зарядити всі девайси. 
+
+У нас усі кафе надають можливість приходити з ноутом і працювати, там є генератори та інтернет. 
+
+Харків давно пристосувався до обстановки, життя триває.
