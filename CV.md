@@ -148,16 +148,22 @@ Creation and maintenance of new pages with a common start page (deploy without t
 Frontend: Vue.js, Vuetify, Nuxt
 Backend: Node.js, Express.
 
+_______________________
+
 ## Languages
 English B1-B2
+
+_______________________________________
 
 ## References
 <a href="https://garevna.github.io/js-lessons/" target="blank">
   <img src="https://garevna.github.io/js-samples/images/JS.gif" height="64" />
 </a>
 
+______________________________________
+
 ## Reviews and recommendations
-[<img width="48" src="https://garevna.github.io/admin-dashboard/img/logo.png" /> DGtek](https://www.linkedin.com/in/garevna/details/recommendations/?detailScreenTabIndex=2)
+[<img width="48" src="https://garevna.github.io/admin-dashboard/img/logo.png" /> DGtek](https://www.linkedin.com/in/garevna/details/recommendations/?detailScreenTabIndex=0)
 
 ![572f240c731ddadeaecd0ed1cdc8ab67](https://github.com/user-attachments/assets/9a29f3f9-4afa-43e1-9a09-0e0b2def69eb)
 
